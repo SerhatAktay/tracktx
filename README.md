@@ -9,7 +9,7 @@
 [![Docker](https://img.shields.io/badge/docker-supported-0db7ed.svg)](https://www.docker.com/)
 [![Conda](https://img.shields.io/badge/conda-supported-green.svg)](https://conda.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Release](https://img.shields.io/badge/release-1.4.0-blue.svg)](https://github.com/serhataktay/tracktx/releases/tag/v1.4.0)
+[![Release](https://img.shields.io/badge/release-1.5.0-blue.svg)](https://github.com/serhataktay/tracktx/releases/tag/v1.5.0)
 
 </div>
 
@@ -43,7 +43,7 @@ One command takes raw reads to publication-ready outputs. It handles single- and
 
 Every track set comes in two flavors: `main` (best alignment per read, for quantitative analysis) and `allMap` (every reported alignment, for spotting signal in repetitive regions), split by the `NH` tag.
 
-This README describes the `main` branch. Features marked *unreleased* are newer than 1.4.0; see the [changelog](CHANGELOG.md).
+This README describes the `main` branch. See the [changelog](CHANGELOG.md) for what changed between releases.
 
 ---
 
@@ -278,9 +278,9 @@ results/
 
 **Divergent transcription.** The threshold (`advanced.divergent_fdr`) ranks candidate calls. It is **not** a calibrated false discovery rate: in our tests, shuffled signal gave single-shuffle estimates of 0.58 to 0.79. Judge calls against independent data such as chromatin accessibility. Each run reports its own measurement in the QC report.
 
-*Unreleased:* with `divergent_threshold: auto`, the default calibration (`divergent_calibration_method: target_peaks`) picks the smallest threshold that gives at most `divergent_target_peaks` (100,000) peaks per strand, and mitochondrial and plastid contigs are excluded (`divergent_exclude_contigs`). All three keys go under `advanced`. The config generator offers benchmarked mammal and plant presets built on these keys. Set the method to `percentile` for the 1.4.0 behaviour; `divergent_calibration_percentile` applies only then.
+With `divergent_threshold: auto`, the default calibration (`divergent_calibration_method: target_peaks`) picks the smallest threshold that gives at most `divergent_target_peaks` (100,000) peaks per strand, and mitochondrial and plastid contigs are excluded (`divergent_exclude_contigs`). All three keys go under `advanced`. The config generator offers benchmarked mammal and plant presets built on these keys. Set the method to `percentile` for the 1.5.0 behaviour; `divergent_calibration_percentile` applies only then.
 
-**Normalization.** CPM is always computed. siCPM needs a spike-in genome and a `control_label` that matches your baseline condition; otherwise it is disabled with a warning. *Unreleased:* gene-end normalization (`norm.gene_end_method`, including `long_gene` for 3′ ends of long genes), and a warning when spike-in reads fall below `norm.spike_min_fraction_pct` or differ more than 3-fold between replicates.
+**Normalization.** CPM is always computed. siCPM needs a spike-in genome and a `control_label` that matches your baseline condition; otherwise it is disabled with a warning. Also: gene-end normalization (`norm.gene_end_method`, including `long_gene` for 3′ ends of long genes), and a warning when spike-in reads fall below `norm.spike_min_fraction_pct` or differ more than 3-fold between replicates.
 
 ---
 
@@ -335,7 +335,7 @@ The pipeline **auto-detects** your environment, but you can force a specific pro
 
 ## Resuming, Storage and Performance
 
-*Unreleased:* stages from preprocessing (module 03) onward save their outputs in `<output_dir>/.store/`. A stage whose code, parameters and inputs are unchanged is skipped, even without `work/` or `-resume`. Put parameter changes in the params file, because undeclared `--key value` overrides are not tracked.
+Stages from preprocessing (module 03) onward save their outputs in `<output_dir>/.store/`. A stage whose code, parameters and inputs are unchanged is skipped, even without `work/` or `-resume`. Put parameter changes in the params file, because undeclared `--key value` overrides are not tracked.
 
 Details, disk footprint, external-drive mode and pruning old outputs: [docs/PERFORMANCE.md](docs/PERFORMANCE.md)
 

@@ -4,6 +4,8 @@ All notable changes to TrackTx are documented in this file.
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-14
+
 ### Added
 - Config generator, step 5: option to handle paired-end readthrough into the opposite end's UMI/barcode. It prefixes the adapter of the reading-through read with one `N` per 5' UMI/barcode base and adds `;min_overlap=<length+3>`. Off by default. README section "Readthrough into the UMI or barcode (paired-end)" documents the layout, the overlap rule (cutadapt counts `N`s towards the overlap, so the default of 3 shortens every read) and what it cannot recover. No pipeline code changed.
 - Config generator: benchmarked divergent-transcription presets "Mammal" and "Plant", and fields for `divergent_calibration_method` and `divergent_target_peaks`. Chosen on alternate chromosomes of public PRO-seq data and scored on the rest; plants against gene annotation only. They do not lower the empirical-null FDR, and the mammal preset did worse than the defaults on a low-depth library.

@@ -5,7 +5,8 @@ type: software
 authors:
   - family-names: Aktay-Kiselman
     given-names: Serhat
+    affiliation: "KTH Royal Institute of Technology, Science for Life Laboratory"
 repository-code: "https://github.com/SerhatAktay/TrackTx"
 license: MIT
-version: "1.4.0"
-date-released: "2026-09-17"
+version: "1.5.0"
+date-released: "2026-12-14"

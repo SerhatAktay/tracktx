@@ -84,8 +84,7 @@ This release promotes the `dev` branch (Nextflow 26 compatibility line) to `main
 It does **not** include a separate line of work that had been developing on the old
 `main` in parallel (GRO-seq support, native TAIR10 handling, TSS-based replicate
 merging, an nfmon TUI redesign, and additional align/divergent-detector performance
-tuning). That history is preserved under the tag `main-archive-pre-v1.3.0` for future
-porting into `dev`/`main` on a case-by-case basis.
+tuning).
 
 ### Added
 - Multimapper-aware `allMap` coverage tracks alongside the existing `main` tracks, with `NH`-tag-based uniqueness (`align.multimap_k`) replacing MAPQ-only filtering throughout QC, pol metrics, and reports.

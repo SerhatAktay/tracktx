@@ -10,6 +10,7 @@
 [![Conda](https://img.shields.io/badge/conda-supported-green.svg)](https://conda.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Release](https://img.shields.io/badge/release-1.5.0-blue.svg)](https://github.com/serhataktay/tracktx/releases/tag/v1.5.0)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25191552.svg)](https://doi.org/10.5281/zenodo.25191552)
 
 </div>
 
@@ -364,6 +365,8 @@ A failed process prints a `TRACKTX ERROR` block naming the problem and the fix. 
 ## Citation
 
 If TrackTx is useful for your research, please cite it using [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository" button).
+
+Archived on Zenodo: every release has its own DOI, and [10.5281/zenodo.25191552](https://doi.org/10.5281/zenodo.25191552) always points to the latest. Release 1.5.0 is [10.5281/zenodo.25191553](https://doi.org/10.5281/zenodo.25191553).
 
 ### Key References
 - **PRO-seq**: [Kwak et al., 2013](https://doi.org/10.1126/science.1229386) - Precision run-on sequencing

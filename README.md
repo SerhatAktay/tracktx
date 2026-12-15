@@ -377,7 +377,7 @@ Archived on Zenodo: every release has its own DOI, and [10.5281/zenodo.25191552]
 
 ## Credits
 
-TrackTx is developed and maintained by [Serhat Aktay](https://github.com/SerhatAktay).
+TrackTx is developed and maintained by [Serhat Aktay-Kiselman](https://github.com/SerhatAktay).
 
 Bug reports and feature requests: [GitHub Issues](https://github.com/serhataktay/tracktx/issues)
 

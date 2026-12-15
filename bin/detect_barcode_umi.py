@@ -83,7 +83,7 @@ Usage:
     # Run the built-in synthetic self-test (no FASTQ needed)
     python detect_barcode_umi.py --self-test
 
-Author: Serhat Aktay (TrackTx pipeline)
+Author: Serhat Aktay-Kiselman (TrackTx pipeline)
 Version: 1.0
 """
 

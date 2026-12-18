@@ -631,6 +631,8 @@ def pair_peaks_on_chromosome(
     Pair positive and negative peaks on a single chromosome.
     
     Finds all positive-negative peak pairs that are:
+    - In divergent orientation: the minus-strand peak's midpoint is not to the
+      right of the plus-strand peak's midpoint (otherwise the two are convergent)
     - Within nt_window bp of each other (edge-to-edge or overlapping)
     - Meet minimum balance requirement (if balance > 0)
     
@@ -688,6 +690,8 @@ def pair_peaks_on_chromosome(
         
         # Distance filter
         dist_mask = (overlap > 0) | (gap <= nt_window)
+        # Orientation filter: divergent pairs have minus left of plus
+        dist_mask &= (ns_slice + ne_slice) <= (ps[i] + pe[i])
         if not dist_mask.any():
             continue
         

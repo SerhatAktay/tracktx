@@ -9,7 +9,7 @@
 [![Docker](https://img.shields.io/badge/docker-supported-0db7ed.svg)](https://www.docker.com/)
 [![Conda](https://img.shields.io/badge/conda-supported-green.svg)](https://conda.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Release](https://img.shields.io/badge/release-1.5.0-blue.svg)](https://github.com/serhataktay/tracktx/releases/tag/v1.5.0)
+[![Release](https://img.shields.io/badge/release-1.6.0-blue.svg)](https://github.com/serhataktay/tracktx/releases/tag/v1.6.0)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25191552.svg)](https://doi.org/10.5281/zenodo.25191552)
 
 </div>

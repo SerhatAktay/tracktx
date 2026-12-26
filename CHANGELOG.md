@@ -4,6 +4,8 @@ All notable changes to TrackTx are documented in this file.
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-12-26
+
 ### Fixed
 - Divergent transcription: peak pairing checks strand orientation. A minus-strand peak whose midpoint lies to the right of the plus-strand peak (a convergent pair) is no longer paired. Call sets change.
 

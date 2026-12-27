@@ -25,7 +25,7 @@ name: tracktx
 channels:
   - conda-forge
   - bioconda
-  - defaults
+  - nodefaults          # do not add Anaconda's default channels
 # channel_priority: strict  # Deprecated in newer conda versions
 
 dependencies:
@@ -53,7 +53,7 @@ dependencies:
   - which               # Command location utility (used in validation)
 
   # ── I/O & QC ───────────────────────────────────────────────────────────
-  - fastqc              # Standard per-sample QC (HTML reports)
+  - fastqc=0.12.1       # 0.13 rejects -o; standard per-sample QC (HTML reports)
   - multiqc             # Aggregated QC reporting
   - deeptools           # Cohort PCA + correlation heatmap (module 16); guarded but expected
   - seqkit              # Fast FASTQ/FASTA utilities
